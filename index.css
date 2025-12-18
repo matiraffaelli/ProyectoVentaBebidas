@@ -1,0 +1,20 @@
+.navbar {
+    background-color: hsla(0, 0%, 0%, 0.930);
+}
+
+.imagen_logo {
+    width: 200px;
+    height: 100px;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: transparent;
+}
+
+main {
+    background-color: black;
+}
+
+footer {
+    background-color: black;
+}
